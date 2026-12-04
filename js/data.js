@@ -13,10 +13,11 @@ const PROFILE = {
   github: "https://github.com/ffirmino",
   whatsapp: "https://api.whatsapp.com/send?phone=5511938037232&text=Ol%C3%A1%20Fabio!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar.",
   brand: "FSK IT",
-  years: 17,
+  years: 13,
   summary:
-    "Desenvolvedor .NET com 17 anos de experiência construindo APIs, sistemas corporativos, " +
-    "robôs (RPAs) e integrações. Atuo de ponta a ponta: back-end em C#/.NET, front-end em " +
+    "Desenvolvedor .NET com 13 anos de experiência construindo APIs, sistemas corporativos, " +
+    "robôs (RPAs) e integrações, com base anterior de 4 anos em infraestrutura e suporte ao usuário " +
+    "e 6 anos como professor e coordenador de curso. Atuo de ponta a ponta: back-end em C#/.NET, front-end em " +
     "Angular e React, modelagem de banco (SQL Server, Oracle, PostgreSQL) e deploy em nuvem.",
   highlights: [
     "Meios de pagamento, adquirência e conciliação eletrônica (Adyen, PayGo)",
@@ -27,8 +28,23 @@ const PROFILE = {
   ]
 };
 
-/* status: "online" | "dev" | "local" */
+/* status: "online" | "homolog" | "dev" | "local" */
 const PROJECTS = [
+  {
+    id: "fsk-jornada",
+    name: "FSK Jornada",
+    tagline: "Ponto, jornada e timesheet com calculadora CLT x PJ x Cooperado",
+    description:
+      "Sistema multiempresa de controle de ponto e jornada, timesheet por projeto/cliente e calculadora " +
+      "CLT x PJ (Simples Nacional, Fator R) x Cooperado. Marcação via extensão do Chrome e app Android, " +
+      "registros imutáveis com hash encadeado, espelho de ponto e fluxo de aprovação de ajustes por perfis " +
+      "(Operador, Coordenador, RH e Admin). Portal web em Angular e app Android em .NET MAUI.",
+    stack: [".NET 10", "Clean Architecture", "Angular", ".NET MAUI", "Android", "PostgreSQL", "JWT", "Hangfire"],
+    status: "homolog",
+    year: "2026",
+    note: "// produto proprietário · demo sob solicitação",
+    links: []
+  },
   {
     id: "radar-vagas",
     name: "Radar de Vagas",
@@ -106,7 +122,7 @@ const PROJECTS = [
 
 /* Resumo da trajetória — detalhes completos ficam no LinkedIn */
 const EXPERIENCE_SUMMARY =
-  "17 anos desenvolvendo em .NET para bancos (cartões de crédito e débito), meios de pagamento, " +
+  "13 anos desenvolvendo em .NET para bancos (cartões de crédito e débito), meios de pagamento, " +
   "e-procurement (Mercado Eletrônico) e distribuição farmacêutica (Grupo SC / Oncoprod), " +
   "em consultorias como BRQ, Cognizant e Tecmaster.";
 const EXPERIENCE_DOMAINS = ["Bancos & cartões", "Meios de pagamento", "E-procurement", "Saúde & farma", "Sistemas legados"];

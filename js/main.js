@@ -22,8 +22,8 @@
   ].map(([n, l]) => `<div class="stat reveal"><b>${n}</b><span>${l}</span></div>`).join("");
 
   // Projetos + filtros
-  const statusLabel = { online: "Publicado", dev: "Em desenvolvimento", local: "Local" };
-  const filters = [["todos", "Todos"], ["online", "Publicados"], ["dev", "Em desenvolvimento"]];
+  const statusLabel = { online: "Publicado", homolog: "Em homologação", dev: "Em desenvolvimento", local: "Local" };
+  const filters = [["todos", "Todos"], ["online", "Publicados"], ["homolog", "Em homologação"], ["dev", "Em desenvolvimento"]];
   const renderProjects = (f = "todos") => {
     const list = PROJECTS.filter((p) => f === "todos" || p.status === f);
     $("#project-list").innerHTML = list.map((p) => `
@@ -37,7 +37,7 @@
         <p class="project__desc">${esc(p.description)}</p>
         ${chips(p.stack)}
         <div class="project__links">
-          ${p.links.length ? p.links.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("") : `<span class="soon">// links em breve</span>`}
+          ${p.links.length ? p.links.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("") : `<span class="soon">${esc(p.note || "// links em breve")}</span>`}
         </div>
       </article>`).join("");
   };

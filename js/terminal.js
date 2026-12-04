@@ -64,7 +64,7 @@
 ╚═╝     ╚══════╝╚═╝  ╚═╝    ╚═╝   ╚═╝`;
 
   /* ================= Comandos ================= */
-  const statusTxt = { online: "[PUBLICADO]", dev: "[EM DESENVOLVIMENTO]", local: "[LOCAL]" };
+  const statusTxt = { online: "[PUBLICADO]", homolog: "[EM HOMOLOGAÇÃO]", dev: "[EM DESENVOLVIMENTO]", local: "[LOCAL]" };
   const COMMANDS = {
     help: {
       desc: "lista os comandos",
@@ -119,7 +119,7 @@
           esc(p.description),
           "",
           `<span class="dim">stack:</span> ${p.stack.map((s) => `[${esc(s)}]`).join(" ")}`,
-          p.links.length ? `<span class="dim">links:</span>\n${p.links.map((l) => "  › " + a(l.url, l.label + " ↗")).join("\n")}` : `<span class="dim">links: em breve</span>`
+          p.links.length ? `<span class="dim">links:</span>\n${p.links.map((l) => "  › " + a(l.url, l.label + " ↗")).join("\n")}` : `<span class="dim">links: ${esc(p.note ? p.note.replace(/^\/\/ */, "") : "em breve")}</span>`
         ], 30);
         const i = PROJECTS.indexOf(p);
         line(`\n${i > 0 ? c("\\projeto " + i, "‹ anterior") + "   " : ""}${i < PROJECTS.length - 1 ? c("\\projeto " + (i + 2), "próximo ›") : ""}`);
@@ -276,7 +276,7 @@
     if (!visited) {
       await print([
         `<span class="dim">FSK-BIOS v2.0.26  (C) ${new Date().getFullYear()} FSK IT</span>`,
-        `<span class="dim">CPU: C# Core @ 17 anos de experiência ........ OK</span>`,
+        `<span class="dim">CPU: C# Core @ 13 anos de experiência ........ OK</span>`,
         `<span class="dim">RAM: ${PROJECTS.length} projetos carregados ..................... OK</span>`,
         `<span class="dim">NET: estabelecendo conexão segura com fsk-it ... OK</span>`
       ], 160);
