@@ -46,6 +46,21 @@ const PROJECTS = [
     links: []
   },
   {
+    id: "fsk-medtrack",
+    name: "FSK MedTrack",
+    tagline: "App Android de saúde: medicação com alarmes, registros e relatórios",
+    description:
+      "Aplicativo Android para registros pessoais de saúde e controle de medicação, com alarmes de horário " +
+      "(inclusive para medicamento controlado) e relatórios para levar ao médico. Os dados ficam salvos com " +
+      "conta de usuário e sincronização na nuvem por uma API própria, evitando perda de informações. " +
+      "Integração com o relógio Samsung Galaxy Watch em fase de testes.",
+    stack: [".NET MAUI", "C#", "Android", "API .NET", "PostgreSQL (Neon)", "Render", "Galaxy Watch"],
+    status: "homolog",
+    year: "2026",
+    note: "// repositório privado · demo sob solicitação",
+    links: []
+  },
+  {
     id: "radar-vagas",
     name: "Radar de Vagas",
     tagline: "Vagas do LinkedIn direto no Telegram, resumidas por IA",
