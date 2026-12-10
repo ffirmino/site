@@ -53,9 +53,9 @@ const PROJECTS = [
       "Aplicativo Android para registros pessoais de saúde e controle de medicação, com alarmes de horário " +
       "(inclusive para medicamento controlado) e relatórios para levar ao médico. Os dados ficam salvos com " +
       "conta de usuário e sincronização na nuvem por uma API própria, evitando perda de informações. " +
-      "Integração com o relógio Samsung Galaxy Watch em fase de testes.",
+      "Integração com o relógio Samsung Galaxy Watch.",
     stack: [".NET MAUI", "C#", "Android", "API .NET", "PostgreSQL (Neon)", "Render", "Galaxy Watch"],
-    status: "homolog",
+    status: "online",
     year: "2026",
     note: "// repositório privado · demo sob solicitação",
     links: []
